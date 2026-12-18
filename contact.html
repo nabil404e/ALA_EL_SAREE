@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ALA EL SAREE - Contact & FAQ</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<div class="navbar">
+    <a href="index.html" class="logo"><i class="fa-solid fa-bolt"></i> ALA EL SAREE</a>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="restaurants.html">Restaurants</a></li>
+        <li><a href="supermarket.html">Supermarket</a></li>
+        <li><a href="pharmacy.html">Pharmacy</a></li>
+        <li><a href="offers.html">Offers</a></li>
+        <li><a href="tracking.html">Track</a></li>
+        <li><a href="captain.html">Captains</a></li>
+        <li><a class="active" href="contact.html">Contact</a></li>
+    </ul>
+    <a href="cart.html" class="cart-pill"><i class="fa-solid fa-bag-shopping"></i> Cart (<span id="cart-count">0</span>)</a>
+</div>
+
+<div class="page-container">
+    <div class="page-header">
+        <h1 class="page-title">Customer <span>Support &amp; FAQ</span></h1>
+        <p class="page-subtitle">Need help with an active delivery or want to partner your store with ALA EL SAREE?</p>
+    </div>
+
+    <div class="two-col">
+        <div>
+            <div class="card" style="margin-bottom:24px;">
+                <img src="images/support.jpg" alt="Friendly Customer Support & Delivery" class="card-photo">
+                <div class="card-content">
+                    <span class="card-tag">24/7 LIVE DISPATCH DESK</span>
+                    <h3>Direct Hotline &amp; Headquarters</h3>
+                    <p><i class="fa-solid fa-phone" style="color:#ff6b35; margin-right:6px;"></i> Hotline: <strong>19842</strong> &bull; <i class="fa-solid fa-envelope" style="color:#10b981; margin:0 6px;"></i> support@alaelsaree.com<br>
+                    <i class="fa-solid fa-location-dot" style="color:#ff6b35; margin-right:6px;"></i> 24 El-Tahrir Logistics Hub, Open 24 Hours / 7 Days</p>
+                </div>
+            </div>
+
+            <div class="form-box">
+                <h3>Send Us a Message</h3>
+                <form onsubmit="submitContactForm(event)">
+                    <div class="form-group">
+                        <label>Your Name *</label>
+                        <input type="text" placeholder="Enter your name" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Email or Phone *</label>
+                        <input type="text" placeholder="Enter your email or phone" required>
+                    </div>
+                    <div class="form-group">
+                        <label>How Can We Help? *</label>
+                        <textarea rows="4" placeholder="Write your message or order number..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary" style="width:100%; justify-content:center;">Send Message</button>
+                </form>
+            </div>
+        </div>
+
+        <div>
+            <h3 style="font-family:Georgia, serif; font-size:26px; font-weight:normal; margin-bottom:18px;">Frequently Asked Questions</h3>
+            
+            <div class="faq-item open">
+                <button class="faq-question" onclick="toggleFaq(this)">How fast is standard delivery? <i class="fa-solid fa-chevron-down"></i></button>
+                <div class="faq-answer">Most restaurant and pharmacy orders arrive within 20 to 30 minutes depending on your distance from the store.</div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question" onclick="toggleFaq(this)">How can I track my delivery captain? <i class="fa-solid fa-chevron-down"></i></button>
+                <div class="faq-answer">After placing your order, you receive a unique Order ID (like AS-4821) which you can enter on the Track page to view live stages.</div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question" onclick="toggleFaq(this)">What promo codes are currently active? <i class="fa-solid fa-chevron-down"></i></button>
+                <div class="faq-answer">Use <strong>SAREE20</strong> for 20% off your cart subtotal, or <strong>FREEDEL</strong> for zero delivery fees.</div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question" onclick="toggleFaq(this)">How do I register as a delivery captain? <i class="fa-solid fa-chevron-down"></i></button>
+                <div class="faq-answer">Visit the Captains page, calculate your weekly income, and submit your phone number and vehicle type for same-day onboarding.</div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<footer class="footer">
+    <div class="footer-inner">
+        <div>
+            <a href="index.html" class="logo"><i class="fa-solid fa-bolt"></i> ALA EL SAREE</a>
+            <p class="footer-desc">Fastest urban delivery platform connecting restaurants, supermarkets, and 24/7 pharmacies straight to your door.</p>
+        </div>
+        <div class="footer-links">
+            <a href="about.html">About Us</a>
+            <a href="services.html">Services</a>
+            <a href="offers.html">Offers</a>
+            <a href="tracking.html">Live Tracking</a>
+            <a href="captain.html">Join as Captain</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <span>&copy; 2026 ALA EL SAREE Delivery Co. All rights reserved.</span>
+        <span>Built with Pure HTML5, CSS3 &amp; JavaScript</span>
+    </div>
+</footer>
+<div id="toast" class="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ALA EL SAREE - Shopping Cart</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<div class="navbar">
+    <a href="index.html" class="logo"><i class="fa-solid fa-bolt"></i> ALA EL SAREE</a>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="restaurants.html">Restaurants</a></li>
+        <li><a href="supermarket.html">Supermarket</a></li>
+        <li><a href="pharmacy.html">Pharmacy</a></li>
+        <li><a href="offers.html">Offers</a></li>
+        <li><a href="tracking.html">Track</a></li>
+        <li><a href="captain.html">Captains</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <a href="cart.html" class="cart-pill active"><i class="fa-solid fa-bag-shopping"></i> Cart (<span id="cart-count">0</span>)</a>
+</div>
+
+<div class="page-container">
+    <div class="page-header">
+        <h1 class="page-title">Your <span>Shopping Cart</span></h1>
+        <p class="page-subtitle">Review your items, apply a promo code, and proceed to instant doorstep dispatch.</p>
+    </div>
+
+    <div class="two-col">
+        <div>
+            <table class="cart-table">
+                <thead>
+                    <tr>
+                        <th>Item</th>
+                        <th>Price</th>
+                        <th>Qty</th>
+                        <th>Total</th>
+                        <th></th>
+                    </tr>
+                </thead>
+                <tbody id="cart-tbody"></tbody>
+            </table>
+
+            <div class="form-box" style="margin-top:24px;">
+                <h3>Apply Promo Code</h3>
+                <div style="display:flex; gap:10px;">
+                    <input type="text" id="promo-input" class="search-input" style="flex:1;" placeholder="Enter SAREE20 or FREEDEL">
+                    <button type="button" class="btn-primary" onclick="applyPromo()">Apply</button>
+                </div>
+            </div>
+        </div>
+
+        <div>
+            <div class="card" style="margin-bottom:22px;">
+                <img src="images/handoff.png" alt="Doorstep Delivery Guarantee" class="card-photo">
+                <div class="card-content">
+                    <span class="card-tag">Contactless or Hand-to-Hand</span>
+                    <h3>Safe Doorstep Handoff</h3>
+                    <p>Every order is sealed before leaving the store and tracked live until our captain rings your bell.</p>
+                </div>
+            </div>
+
+            <div class="form-box">
+                <h3>Order Summary</h3>
+                <div style="display:flex; justify-content:space-between; margin-bottom:10px; color:#94a3b8;">
+                    <span>Subtotal:</span><strong id="sub-val" style="color:#f8fafc;">0 EGP</strong>
+                </div>
+                <div style="display:flex; justify-content:space-between; margin-bottom:10px; color:#94a3b8;">
+                    <span>Express Delivery Fee:</span><strong id="del-val" style="color:#f8fafc;">0 EGP</strong>
+                </div>
+                <div style="display:flex; justify-content:space-between; margin-bottom:14px; color:#10b981;">
+                    <span>Promo Discount:</span><strong id="disc-val">0 EGP</strong>
+                </div>
+                <div style="display:flex; justify-content:space-between; padding-top:14px; border-top:1px solid #243049; font-size:18px; margin-bottom:20px;">
+                    <span>Grand Total:</span><strong id="total-val" style="color:#ff6b35;">0 EGP</strong>
+                </div>
+                <a href="checkout.html" class="btn-primary" style="width:100%; justify-content:center;">Proceed to Checkout <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<footer class="footer">
+    <div class="footer-inner">
+        <div>
+            <a href="index.html" class="logo"><i class="fa-solid fa-bolt"></i> ALA EL SAREE</a>
+            <p class="footer-desc">Fastest urban delivery platform connecting restaurants, supermarkets, and 24/7 pharmacies straight to your door.</p>
+        </div>
+        <div class="footer-links">
+            <a href="about.html">About Us</a>
+            <a href="services.html">Services</a>
+            <a href="offers.html">Offers</a>
+            <a href="tracking.html">Live Tracking</a>
+            <a href="captain.html">Join as Captain</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <span>&copy; 2026 ALA EL SAREE Delivery Co. All rights reserved.</span>
+        <span>Built with Pure HTML5, CSS3 &amp; JavaScript</span>
+    </div>
+</footer>
+<div id="toast" class="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>

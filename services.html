@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ALA EL SAREE - Services</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<div class="navbar">
+    <a href="index.html" class="logo"><i class="fa-solid fa-bolt"></i> ALA EL SAREE</a>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a class="active" href="services.html">Services</a></li>
+        <li><a href="restaurants.html">Restaurants</a></li>
+        <li><a href="supermarket.html">Supermarket</a></li>
+        <li><a href="pharmacy.html">Pharmacy</a></li>
+        <li><a href="offers.html">Offers</a></li>
+        <li><a href="tracking.html">Track</a></li>
+        <li><a href="captain.html">Captains</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <a href="cart.html" class="cart-pill"><i class="fa-solid fa-bag-shopping"></i> Cart (<span id="cart-count">0</span>)</a>
+</div>
+
+<div class="page-container">
+    <div class="page-header">
+        <h1 class="page-title">Delivery <span>Services</span></h1>
+        <p class="page-subtitle">Three specialized delivery fleets tailored for hot meals, daily groceries, and urgent healthcare.</p>
+    </div>
+
+    <div class="cards-grid" style="margin-bottom: 45px;">
+        <div class="card">
+            <img src="images/burger.png" alt="Restaurant Express Delivery" class="card-photo">
+            <div class="card-content">
+                <span class="card-tag">Thermal Fleet</span>
+                <h3>Restaurant Express</h3>
+                <p>Insulated heat-lock bags ensure burgers, pizzas, and grills arrive fresh out of the oven.</p>
+                <div class="card-footer">
+                    <span class="price">20 - 30 mins</span>
+                    <a href="restaurants.html" class="add-btn">Explore</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="images/dairy.png" alt="Supermarket Box Delivery" class="card-photo">
+            <div class="card-content">
+                <span class="card-tag">Cold-Chain</span>
+                <h3>Supermarket &amp; Fresh Box</h3>
+                <p>Careful handling for fragile eggs, fresh produce, chilled dairy, and weekly household essentials.</p>
+                <div class="card-footer">
+                    <span class="price">30 - 45 mins</span>
+                    <a href="supermarket.html" class="add-btn">Explore</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="images/first-aid.png" alt="24/7 Medical Courier" class="card-photo">
+            <div class="card-content">
+                <span class="card-tag">Priority Dispatch</span>
+                <h3>24/7 Medical &amp; Pharmacy</h3>
+                <p>Tamper-sealed pharmacy bags dispatched on priority routes day and night.</p>
+                <div class="card-footer">
+                    <span class="price">15 - 25 mins</span>
+                    <a href="pharmacy.html" class="add-btn">Explore</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="form-box" style="max-width: 680px; margin: 0 auto;">
+        <h3><i class="fa-solid fa-calculator" style="color:#ff6b35; margin-right:8px;"></i> Instant Delivery Fee &amp; ETA Calculator</h3>
+        <div class="form-group">
+            <label>Select Delivery Zone</label>
+            <select id="zone-select">
+                <option value="20">Downtown / City Center (20 EGP Base)</option>
+                <option value="25">New District / East Side (25 EGP Base)</option>
+                <option value="35">Suburbs / University Zone (35 EGP Base)</option>
+            </select>
+        </div>
+        <div class="form-group">
+            <label>Delivery Speed</label>
+            <select id="speed-select">
+                <option value="1">Standard Express (25 - 35 mins)</option>
+                <option value="1.35">Turbo Priority Rider (15 - 20 mins)</option>
+            </select>
+        </div>
+        <div class="form-group">
+            <label>Estimated Package Weight (kg)</label>
+            <input type="number" id="weight-input" value="2" min="1" max="25">
+        </div>
+        <button type="button" class="btn-primary" style="width:100%; justify-content:center;" onclick="calculateDelivery()">Calculate Fee &amp; Arrival Time</button>
+        <p id="calc-result" style="margin-top:18px; text-align:center; font-size:16px; color:#e2e8f0;"></p>
+    </div>
+</div>
+
+<footer class="footer">
+    <div class="footer-inner">
+        <div>
+            <a href="index.html" class="logo"><i class="fa-solid fa-bolt"></i> ALA EL SAREE</a>
+            <p class="footer-desc">Fastest urban delivery platform connecting restaurants, supermarkets, and 24/7 pharmacies straight to your door.</p>
+        </div>
+        <div class="footer-links">
+            <a href="about.html">About Us</a>
+            <a href="services.html">Services</a>
+            <a href="offers.html">Offers</a>
+            <a href="tracking.html">Live Tracking</a>
+            <a href="captain.html">Join as Captain</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <span>&copy; 2026 ALA EL SAREE Delivery Co. All rights reserved.</span>
+        <span>Built with Pure HTML5, CSS3 &amp; JavaScript</span>
+    </div>
+</footer>
+<div id="toast" class="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>

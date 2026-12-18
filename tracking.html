@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ALA EL SAREE - Live Tracking</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<div class="navbar">
+    <a href="index.html" class="logo"><i class="fa-solid fa-bolt"></i> ALA EL SAREE</a>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="restaurants.html">Restaurants</a></li>
+        <li><a href="supermarket.html">Supermarket</a></li>
+        <li><a href="pharmacy.html">Pharmacy</a></li>
+        <li><a href="offers.html">Offers</a></li>
+        <li><a class="active" href="tracking.html">Track</a></li>
+        <li><a href="captain.html">Captains</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <a href="cart.html" class="cart-pill"><i class="fa-solid fa-bag-shopping"></i> Cart (<span id="cart-count">0</span>)</a>
+</div>
+
+<div class="page-container">
+    <div class="page-header">
+        <h1 class="page-title">Live Order <span>GPS Tracking</span></h1>
+        <p class="page-subtitle">Follow your captain in real time from store pickup to your front door.</p>
+    </div>
+
+    <div class="two-col">
+        <div class="form-box">
+            <div style="display:flex; gap:10px; margin-bottom:24px;">
+                <input type="text" id="track-input" class="search-input" style="flex:1;" value="AS-4821" placeholder="Enter Order ID (e.g. AS-4821)">
+                <button type="button" class="btn-primary" onclick="trackOrder()">Track</button>
+            </div>
+
+            <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px;">
+                <div>
+                    <span style="color:#94a3b8; font-size:13px;">Active Shipment:</span>
+                    <h3 id="active-order-id" style="color:#ff6b35; margin:0;">AS-4821</h3>
+                </div>
+                <span class="badge-mint"><i class="fa-solid fa-satellite-dish"></i> LIVE GPS ACTIVE</span>
+            </div>
+
+            <div class="tracker-steps">
+                <div class="step-box done" id="step-1">
+                    <i class="fa-solid fa-receipt"></i>
+                    <h4>1. Confirmed</h4>
+                    <small style="color:#94a3b8;">Order accepted</small>
+                </div>
+                <div class="step-box done" id="step-2">
+                    <i class="fa-solid fa-box-open"></i>
+                    <h4>2. Packing</h4>
+                    <small style="color:#94a3b8;">Sealed at store</small>
+                </div>
+                <div class="step-box" id="step-3">
+                    <i class="fa-solid fa-motorcycle"></i>
+                    <h4>3. On The Way</h4>
+                    <small style="color:#94a3b8;">En route to you</small>
+                </div>
+                <div class="step-box" id="step-4">
+                    <i class="fa-solid fa-house-circle-check"></i>
+                    <h4>4. Delivered</h4>
+                    <small style="color:#94a3b8;">At your door</small>
+                </div>
+            </div>
+
+            <p id="live-status-text" style="background:#0b0f19; padding:14px; border-radius:8px; border:1px solid #243049; margin-bottom:18px; font-size:14px;"></p>
+
+            <button type="button" class="btn-outline" style="width:100%; justify-content:center;" onclick="advanceStage()"><i class="fa-solid fa-forward-step"></i> Simulate Next Delivery Stage (Demo)</button>
+        </div>
+
+        <div class="card">
+            <img src="images/tracking.jpg" alt="Captain Checking GPS Navigation" class="card-photo">
+            <div class="card-content">
+                <span class="card-tag">Assigned Fleet Captain</span>
+                <h3>Captain Ahmed Hassan</h3>
+                <p>Vehicle: Electric Delivery Scooter &bull; Plate: <strong>SR-904</strong><br>Rating: <strong>4.96 ★</strong> (1,420 completed deliveries)</p>
+                <div class="card-footer">
+                    <span class="price" style="font-size:15px;"><i class="fa-solid fa-clock"></i> ETA: 12 mins</span>
+                    <a href="contact.html" class="add-btn"><i class="fa-solid fa-phone"></i> Support</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<footer class="footer">
+    <div class="footer-inner">
+        <div>
+            <a href="index.html" class="logo"><i class="fa-solid fa-bolt"></i> ALA EL SAREE</a>
+            <p class="footer-desc">Fastest urban delivery platform connecting restaurants, supermarkets, and 24/7 pharmacies straight to your door.</p>
+        </div>
+        <div class="footer-links">
+            <a href="about.html">About Us</a>
+            <a href="services.html">Services</a>
+            <a href="offers.html">Offers</a>
+            <a href="tracking.html">Live Tracking</a>
+            <a href="captain.html">Join as Captain</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <span>&copy; 2026 ALA EL SAREE Delivery Co. All rights reserved.</span>
+        <span>Built with Pure HTML5, CSS3 &amp; JavaScript</span>
+    </div>
+</footer>
+<div id="toast" class="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ALA EL SAREE - Supermarket</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<div class="navbar">
+    <a href="index.html" class="logo"><i class="fa-solid fa-bolt"></i> ALA EL SAREE</a>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="restaurants.html">Restaurants</a></li>
+        <li><a class="active" href="supermarket.html">Supermarket</a></li>
+        <li><a href="pharmacy.html">Pharmacy</a></li>
+        <li><a href="offers.html">Offers</a></li>
+        <li><a href="tracking.html">Track</a></li>
+        <li><a href="captain.html">Captains</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <a href="cart.html" class="cart-pill"><i class="fa-solid fa-bag-shopping"></i> Cart (<span id="cart-count">0</span>)</a>
+</div>
+
+<div class="page-container">
+    <div class="visual-banner">
+        <img src="images/grocery.jpg" alt="Fresh Supermarket Delivery" class="">
+        <div class="visual-banner-overlay">
+            <span class="badge-mint">SAME-HOUR GROCERY RUN</span>
+            <h2>Fresh Supermarket &amp; Organic Produce</h2>
+            <p>Hand-selected fruits, vegetables, dairy, and bakery staples delivered straight to your kitchen.</p>
+        </div>
+    </div>
+
+    <div class="filter-bar">
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="all" onclick="filterItems('all', this)">All Groceries</button>
+            <button class="filter-btn" data-filter="Produce" onclick="filterItems('Produce', this)">Fruits &amp; Veg</button>
+            <button class="filter-btn" data-filter="Dairy" onclick="filterItems('Dairy', this)">Dairy &amp; Eggs</button>
+            <button class="filter-btn" data-filter="Bakery" onclick="filterItems('Bakery', this)">Bakery</button>
+            <button class="filter-btn" data-filter="Pantry" onclick="filterItems('Pantry', this)">Pantry</button>
+        </div>
+        <input type="text" id="search-box" class="search-input" placeholder="Search groceries..." onkeyup="searchItems()">
+    </div>
+
+    <div class="cards-grid">
+        <div class="card product-card" data-category="Produce">
+            <img src="images/vegetables.png" alt="Organic Farm Vegetable Box (5kg)" class="card-photo">
+            <div class="card-content">
+                <span class="card-tag">Produce</span>
+                <h3>Organic Farm Vegetable Box (5kg)</h3>
+                <p>Fresh tomatoes, cucumbers, carrots, bell peppers, and leafy greens.</p>
+                <div class="card-footer">
+                    <span class="price">130 EGP</span>
+                    <button class="add-btn" onclick="addToCart('Organic Farm Vegetable Box (5kg)', 130, 'Supermarket')"><i class="fa-solid fa-plus"></i> Add to Cart</button>
+                </div>
+            </div>
+        </div>
+        <div class="card product-card" data-category="Dairy">
+            <img src="images/dairy.png" alt="Fresh Full-Cream Milk &amp; Cheese Pack" class="card-photo">
+            <div class="card-content">
+                <span class="card-tag">Dairy</span>
+                <h3>Fresh Full-Cream Milk &amp; Cheese Pack</h3>
+                <p>2L farm milk, aged white feta cheese, and natural Greek yogurt.</p>
+                <div class="card-footer">
+                    <span class="price">95 EGP</span>
+                    <button class="add-btn" onclick="addToCart('Fresh Full-Cream Milk &amp; Cheese Pack', 95, 'Supermarket')"><i class="fa-solid fa-plus"></i> Add to Cart</button>
+                </div>
+            </div>
+        </div>
+        <div class="card product-card" data-category="Bakery">
+            <img src="images/bakery.png" alt="Artisan Sourdough &amp; Croissant Basket" class="card-photo">
+            <div class="card-content">
+                <span class="card-tag">Bakery</span>
+                <h3>Artisan Sourdough &amp; Croissant Basket</h3>
+                <p>Baked this morning: whole-grain sourdough loaf and 4 butter croissants.</p>
+                <div class="card-footer">
+                    <span class="price">80 EGP</span>
+                    <button class="add-btn" onclick="addToCart('Artisan Sourdough &amp; Croissant Basket', 80, 'Supermarket')"><i class="fa-solid fa-plus"></i> Add to Cart</button>
+                </div>
+            </div>
+        </div>
+        <div class="card product-card" data-category="Produce">
+            <img src="images/fruits.png" alt="Seasonal Tropical Fruit Crate" class="card-photo">
+            <div class="card-content">
+                <span class="card-tag">Produce</span>
+                <h3>Seasonal Tropical Fruit Crate</h3>
+                <p>Sweet bananas, red apples, juicy oranges, and fresh strawberries.</p>
+                <div class="card-footer">
+                    <span class="price">140 EGP</span>
+                    <button class="add-btn" onclick="addToCart('Seasonal Tropical Fruit Crate', 140, 'Supermarket')"><i class="fa-solid fa-plus"></i> Add to Cart</button>
+                </div>
+            </div>
+        </div>
+        <div class="card product-card" data-category="Dairy">
+            <img src="images/eggs.png" alt="Free-Range Organic Eggs (30 pcs)" class="card-photo">
+            <div class="card-content">
+                <span class="card-tag">Dairy</span>
+                <h3>Free-Range Organic Eggs (30 pcs)</h3>
+                <p>Farm-fresh brown eggs packed in shock-proof protective cartons.</p>
+                <div class="card-footer">
+                    <span class="price">155 EGP</span>
+                    <button class="add-btn" onclick="addToCart('Free-Range Organic Eggs (30 pcs)', 155, 'Supermarket')"><i class="fa-solid fa-plus"></i> Add to Cart</button>
+                </div>
+            </div>
+        </div>
+        <div class="card product-card" data-category="Pantry">
+            <img src="images/pantry.png" alt="Breakfast Pantry Essentials Bundle" class="card-photo">
+            <div class="card-content">
+                <span class="card-tag">Pantry</span>
+                <h3>Breakfast Pantry Essentials Bundle</h3>
+                <p>Pure honey jar, roasted oats, olive oil bottle, and whole-wheat pasta.</p>
+                <div class="card-footer">
+                    <span class="price">185 EGP</span>
+                    <button class="add-btn" onclick="addToCart('Breakfast Pantry Essentials Bundle', 185, 'Supermarket')"><i class="fa-solid fa-plus"></i> Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<footer class="footer">
+    <div class="footer-inner">
+        <div>
+            <a href="index.html" class="logo"><i class="fa-solid fa-bolt"></i> ALA EL SAREE</a>
+            <p class="footer-desc">Fastest urban delivery platform connecting restaurants, supermarkets, and 24/7 pharmacies straight to your door.</p>
+        </div>
+        <div class="footer-links">
+            <a href="about.html">About Us</a>
+            <a href="services.html">Services</a>
+            <a href="offers.html">Offers</a>
+            <a href="tracking.html">Live Tracking</a>
+            <a href="captain.html">Join as Captain</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <span>&copy; 2026 ALA EL SAREE Delivery Co. All rights reserved.</span>
+        <span>Built with Pure HTML5, CSS3 &amp; JavaScript</span>
+    </div>
+</footer>
+<div id="toast" class="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>

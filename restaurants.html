@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ALA EL SAREE - Restaurants</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<div class="navbar">
+    <a href="index.html" class="logo"><i class="fa-solid fa-bolt"></i> ALA EL SAREE</a>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a class="active" href="restaurants.html">Restaurants</a></li>
+        <li><a href="supermarket.html">Supermarket</a></li>
+        <li><a href="pharmacy.html">Pharmacy</a></li>
+        <li><a href="offers.html">Offers</a></li>
+        <li><a href="tracking.html">Track</a></li>
+        <li><a href="captain.html">Captains</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <a href="cart.html" class="cart-pill"><i class="fa-solid fa-bag-shopping"></i> Cart (<span id="cart-count">0</span>)</a>
+</div>
+
+<div class="page-container">
+    <div class="visual-banner">
+        <img src="images/food.jpg" alt="Restaurant Food Delivery" class="">
+        <div class="visual-banner-overlay">
+            <span class="badge-mint">HOT THERMAL DELIVERY</span>
+            <h2>Partner Restaurants &amp; Street Favorites</h2>
+            <p>Prepared fresh upon order and picked up within minutes by our nearest captain.</p>
+        </div>
+    </div>
+
+    <div class="filter-bar">
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="all" onclick="filterItems('all', this)">All Meals</button>
+            <button class="filter-btn" data-filter="Burgers" onclick="filterItems('Burgers', this)">Burgers</button>
+            <button class="filter-btn" data-filter="Pizza" onclick="filterItems('Pizza', this)">Pizza</button>
+            <button class="filter-btn" data-filter="Grill" onclick="filterItems('Grill', this)">Grill</button>
+        </div>
+        <input type="text" id="search-box" class="search-input" placeholder="Search dishes..." onkeyup="searchItems()">
+    </div>
+
+    <div class="cards-grid">
+        <div class="card product-card" data-category="Burgers">
+            <img src="images/burger2.png" alt="Double Smash Burger Combo" class="card-photo">
+            <div class="card-content">
+                <span class="card-tag">Burgers</span>
+                <h3>Double Smash Burger Combo</h3>
+                <p>Two seared beef patties, aged cheddar, brioche bun, and crispy fries.</p>
+                <div class="card-footer">
+                    <span class="price">145 EGP</span>
+                    <button class="add-btn" onclick="addToCart('Double Smash Burger Combo', 145, 'Restaurant')"><i class="fa-solid fa-plus"></i> Add to Cart</button>
+                </div>
+            </div>
+        </div>
+        <div class="card product-card" data-category="Pizza">
+            <img src="images/pizza.png" alt="Wood-Fired Pepperoni Pizza" class="card-photo">
+            <div class="card-content">
+                <span class="card-tag">Pizza</span>
+                <h3>Wood-Fired Pepperoni Pizza</h3>
+                <p>12-inch stone-baked sourdough crust topped with mozzarella and beef pepperoni.</p>
+                <div class="card-footer">
+                    <span class="price">175 EGP</span>
+                    <button class="add-btn" onclick="addToCart('Wood-Fired Pepperoni Pizza', 175, 'Restaurant')"><i class="fa-solid fa-plus"></i> Add to Cart</button>
+                </div>
+            </div>
+        </div>
+        <div class="card product-card" data-category="Grill">
+            <img src="images/shawarma.png" alt="Charcoal Chicken Shawarma Box" class="card-photo">
+            <div class="card-content">
+                <span class="card-tag">Grill</span>
+                <h3>Charcoal Chicken Shawarma Box</h3>
+                <p>Marinated grilled chicken wraps with garlic toum, pickles, and spiced fries.</p>
+                <div class="card-footer">
+                    <span class="price">120 EGP</span>
+                    <button class="add-btn" onclick="addToCart('Charcoal Chicken Shawarma Box', 120, 'Restaurant')"><i class="fa-solid fa-plus"></i> Add to Cart</button>
+                </div>
+            </div>
+        </div>
+        <div class="card product-card" data-category="Burgers">
+            <img src="images/burger.png" alt="Truffle Mushroom Burger" class="card-photo">
+            <div class="card-content">
+                <span class="card-tag">Burgers</span>
+                <h3>Truffle Mushroom Burger</h3>
+                <p>Juicy beef burger glazed with roasted mushroom sauce and Swiss cheese.</p>
+                <div class="card-footer">
+                    <span class="price">160 EGP</span>
+                    <button class="add-btn" onclick="addToCart('Truffle Mushroom Burger', 160, 'Restaurant')"><i class="fa-solid fa-plus"></i> Add to Cart</button>
+                </div>
+            </div>
+        </div>
+        <div class="card product-card" data-category="Pizza">
+            <img src="images/pizza-margherita.png" alt="Four Cheese Margherita Pizza" class="card-photo">
+            <div class="card-content">
+                <span class="card-tag">Pizza</span>
+                <h3>Four Cheese Margherita Pizza</h3>
+                <p>San Marzano tomato base, fresh basil, mozzarella, parmesan, and gouda.</p>
+                <div class="card-footer">
+                    <span class="price">150 EGP</span>
+                    <button class="add-btn" onclick="addToCart('Four Cheese Margherita Pizza', 150, 'Restaurant')"><i class="fa-solid fa-plus"></i> Add to Cart</button>
+                </div>
+            </div>
+        </div>
+        <div class="card product-card" data-category="Grill">
+            <img src="images/grill.png" alt="Mixed Oriental Kebab Platter" class="card-photo">
+            <div class="card-content">
+                <span class="card-tag">Grill</span>
+                <h3>Mixed Oriental Kebab Platter</h3>
+                <p>Charcoal kofta, shish tawook, basmati rice, and tahini salad.</p>
+                <div class="card-footer">
+                    <span class="price">210 EGP</span>
+                    <button class="add-btn" onclick="addToCart('Mixed Oriental Kebab Platter', 210, 'Restaurant')"><i class="fa-solid fa-plus"></i> Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<footer class="footer">
+    <div class="footer-inner">
+        <div>
+            <a href="index.html" class="logo"><i class="fa-solid fa-bolt"></i> ALA EL SAREE</a>
+            <p class="footer-desc">Fastest urban delivery platform connecting restaurants, supermarkets, and 24/7 pharmacies straight to your door.</p>
+        </div>
+        <div class="footer-links">
+            <a href="about.html">About Us</a>
+            <a href="services.html">Services</a>
+            <a href="offers.html">Offers</a>
+            <a href="tracking.html">Live Tracking</a>
+            <a href="captain.html">Join as Captain</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <span>&copy; 2026 ALA EL SAREE Delivery Co. All rights reserved.</span>
+        <span>Built with Pure HTML5, CSS3 &amp; JavaScript</span>
+    </div>
+</footer>
+<div id="toast" class="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>

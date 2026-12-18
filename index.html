@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ALA EL SAREE - Home</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<div class="navbar">
+    <a href="index.html" class="logo"><i class="fa-solid fa-bolt"></i> ALA EL SAREE</a>
+    <ul>
+        <li><a class="active" href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="restaurants.html">Restaurants</a></li>
+        <li><a href="supermarket.html">Supermarket</a></li>
+        <li><a href="pharmacy.html">Pharmacy</a></li>
+        <li><a href="offers.html">Offers</a></li>
+        <li><a href="tracking.html">Track</a></li>
+        <li><a href="captain.html">Captains</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <a href="cart.html" class="cart-pill"><i class="fa-solid fa-bag-shopping"></i> Cart (<span id="cart-count">0</span>)</a>
+</div>
+
+<div class="hero">
+    <div class="hero-badge"><i class="fa-solid fa-bolt"></i> Average Delivery Time: 25 Minutes Across the City</div>
+    <h1>ALA EL SAREE <span>Express Delivery</span></h1>
+    <p>From sizzling restaurant meals to fresh supermarket groceries and 24/7 pharmacy essentials — delivered fast by our uniformed captains.</p>
+    
+    <div class="hero-buttons">
+        <a href="restaurants.html" class="btn-primary"><i class="fa-solid fa-utensils"></i> Order Food Now</a>
+        <a href="tracking.html" class="btn-outline"><i class="fa-solid fa-location-crosshairs"></i> Track Live Order</a>
+    </div>
+
+    <div class="bottom-bar">
+        <span><i class="fa-solid fa-clock"></i> 25-Min Express Fleet</span>
+        <div class="line"></div>
+        <span><i class="fa-solid fa-shield-halved"></i> Sealed &amp; Hygienic Bags</span>
+        <div class="line"></div>
+        <span><i class="fa-solid fa-map-location-dot"></i> Real-Time GPS Rider Map</span>
+        <div class="line"></div>
+        <span><i class="fa-solid fa-headset"></i> 24/7 Live Support</span>
+    </div>
+</div>
+
+<div class="page-container">
+    <div class="page-header">
+        <h2 class="page-title">Everything Delivered <span>On Time</span></h2>
+        <p class="page-subtitle">Choose a category below and experience real-time doorstep delivery powered by our dedicated rider fleet.</p>
+    </div>
+
+    <div class="cards-grid">
+        <div class="card">
+            <img src="images/food.jpg" alt="Hot Restaurant Meals" class="card-photo">
+            <div class="card-content">
+                <span class="card-tag">Hot &amp; Fresh</span>
+                <h3>Top Restaurants</h3>
+                <p>Burgers, wood-fired pizza, grilled shawarma, and local favorites delivered piping hot in insulated thermal bags.</p>
+                <div class="card-footer">
+                    <span class="price">From 65 EGP</span>
+                    <a href="restaurants.html" class="add-btn">Browse Menu</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="images/grocery.jpg" alt="Fresh Supermarket Delivery" class="card-photo">
+            <div class="card-content">
+                <span class="card-tag">Farm Fresh</span>
+                <h3>Daily Supermarket</h3>
+                <p>Handpicked organic fruits, vegetables, fresh bakery, and dairy items brought straight to your kitchen door.</p>
+                <div class="card-footer">
+                    <span class="price">Same-Hour</span>
+                    <a href="supermarket.html" class="add-btn">Shop Groceries</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="images/pharmacy.jpg" alt="24/7 Express Pharmacy" class="card-photo">
+            <div class="card-content">
+                <span class="card-tag">24/7 Care</span>
+                <h3>Express Pharmacy</h3>
+                <p>Urgent medications, vitamins, skincare, and first-aid kits dispatched immediately from certified pharmacies.</p>
+                <div class="card-footer">
+                    <span class="price">Priority 20m</span>
+                    <a href="pharmacy.html" class="add-btn">Order Health</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<footer class="footer">
+    <div class="footer-inner">
+        <div>
+            <a href="index.html" class="logo"><i class="fa-solid fa-bolt"></i> ALA EL SAREE</a>
+            <p class="footer-desc">Fastest urban delivery platform connecting restaurants, supermarkets, and 24/7 pharmacies straight to your door.</p>
+        </div>
+        <div class="footer-links">
+            <a href="about.html">About Us</a>
+            <a href="services.html">Services</a>
+            <a href="offers.html">Offers</a>
+            <a href="tracking.html">Live Tracking</a>
+            <a href="captain.html">Join as Captain</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <span>&copy; 2026 ALA EL SAREE Delivery Co. All rights reserved.</span>
+        <span>Built with Pure HTML5, CSS3 &amp; JavaScript</span>
+    </div>
+</footer>
+<div id="toast" class="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>

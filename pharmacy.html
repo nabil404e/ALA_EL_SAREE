@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ALA EL SAREE - Pharmacy</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<div class="navbar">
+    <a href="index.html" class="logo"><i class="fa-solid fa-bolt"></i> ALA EL SAREE</a>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="restaurants.html">Restaurants</a></li>
+        <li><a href="supermarket.html">Supermarket</a></li>
+        <li><a class="active" href="pharmacy.html">Pharmacy</a></li>
+        <li><a href="offers.html">Offers</a></li>
+        <li><a href="tracking.html">Track</a></li>
+        <li><a href="captain.html">Captains</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <a href="cart.html" class="cart-pill"><i class="fa-solid fa-bag-shopping"></i> Cart (<span id="cart-count">0</span>)</a>
+</div>
+
+<div class="page-container">
+    <div class="visual-banner">
+        <img src="images/pharmacy.jpg" alt="24/7 Express Pharmacy Delivery" class="">
+        <div class="visual-banner-overlay">
+            <span class="badge-mint">24/7 LICENSED PHARMACIES</span>
+            <h2>Express Pharmacy &amp; Wellness Care</h2>
+            <p>Tamper-sealed healthcare packages handed directly from licensed pharmacists to our couriers.</p>
+        </div>
+    </div>
+
+    <div class="filter-bar">
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="all" onclick="filterItems('all', this)">All Health Items</button>
+            <button class="filter-btn" data-filter="Vitamins" onclick="filterItems('Vitamins', this)">Vitamins</button>
+            <button class="filter-btn" data-filter="FirstAid" onclick="filterItems('FirstAid', this)">First Aid</button>
+            <button class="filter-btn" data-filter="Care" onclick="filterItems('Care', this)">Personal Care</button>
+        </div>
+        <input type="text" id="search-box" class="search-input" placeholder="Search medicines or care..." onkeyup="searchItems()">
+    </div>
+
+    <div class="cards-grid">
+        <div class="card product-card" data-category="Vitamins">
+            <img src="images/vitamins.png" alt="Vitamin C 1000mg + Zinc Immunity Pack" class="card-photo">
+            <div class="card-content">
+                <span class="card-tag">Vitamins</span>
+                <h3>Vitamin C 1000mg + Zinc Immunity Pack</h3>
+                <p>Effervescent daily immune support tablets with fast absorption.</p>
+                <div class="card-footer">
+                    <span class="price">110 EGP</span>
+                    <button class="add-btn" onclick="addToCart('Vitamin C 1000mg + Zinc Immunity Pack', 110, 'Pharmacy')"><i class="fa-solid fa-plus"></i> Add to Cart</button>
+                </div>
+            </div>
+        </div>
+        <div class="card product-card" data-category="FirstAid">
+            <img src="images/first-aid.png" alt="Complete Home First-Aid Kit" class="card-photo">
+            <div class="card-content">
+                <span class="card-tag">FirstAid</span>
+                <h3>Complete Home First-Aid Kit</h3>
+                <p>Sterile bandages, antiseptic spray, digital thermometer, and gauze.</p>
+                <div class="card-footer">
+                    <span class="price">220 EGP</span>
+                    <button class="add-btn" onclick="addToCart('Complete Home First-Aid Kit', 220, 'Pharmacy')"><i class="fa-solid fa-plus"></i> Add to Cart</button>
+                </div>
+            </div>
+        </div>
+        <div class="card product-card" data-category="Vitamins">
+            <img src="images/omega3.png" alt="Omega-3 Fish Oil &amp; Multivitamins" class="card-photo">
+            <div class="card-content">
+                <span class="card-tag">Vitamins</span>
+                <h3>Omega-3 Fish Oil &amp; Multivitamins</h3>
+                <p>Daily heart, brain, and energy support capsules (60 softgels).</p>
+                <div class="card-footer">
+                    <span class="price">190 EGP</span>
+                    <button class="add-btn" onclick="addToCart('Omega-3 Fish Oil &amp; Multivitamins', 190, 'Pharmacy')"><i class="fa-solid fa-plus"></i> Add to Cart</button>
+                </div>
+            </div>
+        </div>
+        <div class="card product-card" data-category="Care">
+            <img src="images/skincare.png" alt="Hydrating SPF 50+ Sunscreen Gel" class="card-photo">
+            <div class="card-content">
+                <span class="card-tag">Care</span>
+                <h3>Hydrating SPF 50+ Sunscreen Gel</h3>
+                <p>Dermatologist-tested non-greasy daily sun protection for all skin types.</p>
+                <div class="card-footer">
+                    <span class="price">240 EGP</span>
+                    <button class="add-btn" onclick="addToCart('Hydrating SPF 50+ Sunscreen Gel', 240, 'Pharmacy')"><i class="fa-solid fa-plus"></i> Add to Cart</button>
+                </div>
+            </div>
+        </div>
+        <div class="card product-card" data-category="FirstAid">
+            <img src="images/pain-relief.png" alt="Fast-Relief Headache &amp; Cold Pack" class="card-photo">
+            <div class="card-content">
+                <span class="card-tag">FirstAid</span>
+                <h3>Fast-Relief Headache &amp; Cold Pack</h3>
+                <p>Pharmacy-approved daytime relief tablets and soothing throat lozenges.</p>
+                <div class="card-footer">
+                    <span class="price">65 EGP</span>
+                    <button class="add-btn" onclick="addToCart('Fast-Relief Headache &amp; Cold Pack', 65, 'Pharmacy')"><i class="fa-solid fa-plus"></i> Add to Cart</button>
+                </div>
+            </div>
+        </div>
+        <div class="card product-card" data-category="Care">
+            <img src="images/cleanser.png" alt="Sensitive Skin Gentle Cleanser" class="card-photo">
+            <div class="card-content">
+                <span class="card-tag">Care</span>
+                <h3>Sensitive Skin Gentle Cleanser</h3>
+                <p>Fragrance-free facial wash enriched with ceramides and vitamin B5.</p>
+                <div class="card-footer">
+                    <span class="price">165 EGP</span>
+                    <button class="add-btn" onclick="addToCart('Sensitive Skin Gentle Cleanser', 165, 'Pharmacy')"><i class="fa-solid fa-plus"></i> Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<footer class="footer">
+    <div class="footer-inner">
+        <div>
+            <a href="index.html" class="logo"><i class="fa-solid fa-bolt"></i> ALA EL SAREE</a>
+            <p class="footer-desc">Fastest urban delivery platform connecting restaurants, supermarkets, and 24/7 pharmacies straight to your door.</p>
+        </div>
+        <div class="footer-links">
+            <a href="about.html">About Us</a>
+            <a href="services.html">Services</a>
+            <a href="offers.html">Offers</a>
+            <a href="tracking.html">Live Tracking</a>
+            <a href="captain.html">Join as Captain</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <span>&copy; 2026 ALA EL SAREE Delivery Co. All rights reserved.</span>
+        <span>Built with Pure HTML5, CSS3 &amp; JavaScript</span>
+    </div>
+</footer>
+<div id="toast" class="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>

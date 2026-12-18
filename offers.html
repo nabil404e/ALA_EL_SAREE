@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ALA EL SAREE - Offers & Coupons</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<div class="navbar">
+    <a href="index.html" class="logo"><i class="fa-solid fa-bolt"></i> ALA EL SAREE</a>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="restaurants.html">Restaurants</a></li>
+        <li><a href="supermarket.html">Supermarket</a></li>
+        <li><a href="pharmacy.html">Pharmacy</a></li>
+        <li><a class="active" href="offers.html">Offers</a></li>
+        <li><a href="tracking.html">Track</a></li>
+        <li><a href="captain.html">Captains</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <a href="cart.html" class="cart-pill"><i class="fa-solid fa-bag-shopping"></i> Cart (<span id="cart-count">0</span>)</a>
+</div>
+
+<div class="page-container">
+    <div class="visual-banner">
+        <img src="images/food.jpg" alt="Exclusive Promo Deals" class="">
+        <div class="visual-banner-overlay">
+            <span class="badge-mint">DAILY SAVINGS &amp; VOUCHERS</span>
+            <h2>Exclusive Deals &amp; Promo Codes</h2>
+            <p>Copy any voucher below with one click and apply it directly in your shopping cart.</p>
+        </div>
+    </div>
+
+    <div class="cards-grid">
+        <div class="card">
+            <img src="images/burger2.png" alt="20% Off Restaurant Meals" class="card-photo">
+            <div class="card-content">
+                <span class="card-tag">20% DISCOUNT</span>
+                <h3>First Order Feast</h3>
+                <p>Get 20% off your total cart on any restaurant, burger, or pizza order today.</p>
+                <div class="card-footer">
+                    <span class="coupon-code">SAREE20</span>
+                    <button class="add-btn" onclick="copyCode('SAREE20')"><i class="fa-regular fa-copy"></i> Copy</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="images/bakery.png" alt="Free Supermarket Delivery" class="card-photo">
+            <div class="card-content">
+                <span class="card-tag">ZERO DELIVERY FEE</span>
+                <h3>Free Express Shipping</h3>
+                <p>Enjoy 0 EGP delivery fees on all fresh supermarket boxes and daily essentials.</p>
+                <div class="card-footer">
+                    <span class="coupon-code">FREEDEL</span>
+                    <button class="add-btn" onclick="copyCode('FREEDEL')"><i class="fa-regular fa-copy"></i> Copy</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="images/vitamins.png" alt="Night Pharmacy Priority" class="card-photo">
+            <div class="card-content">
+                <span class="card-tag">24/7 CARE</span>
+                <h3>Late-Night Wellness</h3>
+                <p>Priority 20-minute dispatch on all vitamins and pharmacy orders after 10 PM.</p>
+                <div class="card-footer">
+                    <span class="coupon-code">CARE24</span>
+                    <button class="add-btn" onclick="copyCode('CARE24')"><i class="fa-regular fa-copy"></i> Copy</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<footer class="footer">
+    <div class="footer-inner">
+        <div>
+            <a href="index.html" class="logo"><i class="fa-solid fa-bolt"></i> ALA EL SAREE</a>
+            <p class="footer-desc">Fastest urban delivery platform connecting restaurants, supermarkets, and 24/7 pharmacies straight to your door.</p>
+        </div>
+        <div class="footer-links">
+            <a href="about.html">About Us</a>
+            <a href="services.html">Services</a>
+            <a href="offers.html">Offers</a>
+            <a href="tracking.html">Live Tracking</a>
+            <a href="captain.html">Join as Captain</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <span>&copy; 2026 ALA EL SAREE Delivery Co. All rights reserved.</span>
+        <span>Built with Pure HTML5, CSS3 &amp; JavaScript</span>
+    </div>
+</footer>
+<div id="toast" class="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>

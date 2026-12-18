@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ALA EL SAREE - Checkout</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<div class="navbar">
+    <a href="index.html" class="logo"><i class="fa-solid fa-bolt"></i> ALA EL SAREE</a>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="restaurants.html">Restaurants</a></li>
+        <li><a href="supermarket.html">Supermarket</a></li>
+        <li><a href="pharmacy.html">Pharmacy</a></li>
+        <li><a href="offers.html">Offers</a></li>
+        <li><a href="tracking.html">Track</a></li>
+        <li><a href="captain.html">Captains</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <a href="cart.html" class="cart-pill"><i class="fa-solid fa-bag-shopping"></i> Cart (<span id="cart-count">0</span>)</a>
+</div>
+
+<div class="page-container">
+    <div class="visual-banner">
+        <img src="images/hero.jpg" alt="Fast Delivery Riders Ready" class="">
+        <div class="visual-banner-overlay">
+            <span class="badge-mint">DISPATCH READY</span>
+            <h2>Complete Your Express Order</h2>
+            <p>Enter your delivery address below to assign the nearest captain immediately.</p>
+        </div>
+    </div>
+
+    <div class="form-box" style="max-width:650px; margin:0 auto;">
+        <h3>Delivery &amp; Payment Details</h3>
+        <form onsubmit="submitCheckout(event)">
+            <div class="form-group">
+                <label>Full Name *</label>
+                <input type="text" id="cust-name" placeholder="e.g., Nabil Ahmed" required>
+            </div>
+            <div class="form-group">
+                <label>Mobile Number *</label>
+                <input type="text" id="cust-phone" placeholder="e.g., 0100 123 4567" required>
+            </div>
+            <div class="form-group">
+                <label>Delivery Address (Street, Building, Floor) *</label>
+                <textarea id="cust-address" rows="3" placeholder="Enter your exact delivery address..." required></textarea>
+            </div>
+            <div class="form-group">
+                <label>Payment Method</label>
+                <select id="pay-method">
+                    <option value="cod">Cash on Delivery (COD)</option>
+                    <option value="card">Credit / Debit Card</option>
+                    <option value="wallet">Mobile Wallet (Vodafone Cash / InstaPay)</option>
+                </select>
+            </div>
+            <button type="submit" class="btn-primary" style="width:100%; justify-content:center;"><i class="fa-solid fa-paper-plane"></i> Confirm &amp; Dispatch Rider</button>
+        </form>
+        <div id="checkout-result"></div>
+    </div>
+</div>
+
+<footer class="footer">
+    <div class="footer-inner">
+        <div>
+            <a href="index.html" class="logo"><i class="fa-solid fa-bolt"></i> ALA EL SAREE</a>
+            <p class="footer-desc">Fastest urban delivery platform connecting restaurants, supermarkets, and 24/7 pharmacies straight to your door.</p>
+        </div>
+        <div class="footer-links">
+            <a href="about.html">About Us</a>
+            <a href="services.html">Services</a>
+            <a href="offers.html">Offers</a>
+            <a href="tracking.html">Live Tracking</a>
+            <a href="captain.html">Join as Captain</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <span>&copy; 2026 ALA EL SAREE Delivery Co. All rights reserved.</span>
+        <span>Built with Pure HTML5, CSS3 &amp; JavaScript</span>
+    </div>
+</footer>
+<div id="toast" class="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
